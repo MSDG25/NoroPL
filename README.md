@@ -4,6 +4,12 @@
 
 NöroPL, makinelerin ve insansız sistemlerin çevrelerindeki nesnelerin uzaklığını ve biçimini ek bir derinlik sensörü kullanmadan algılamasını hedefliyor. Canlı prototip, görüntüyü T3 Gemstone O1 üzerinde işler.
 
+## Gemstone O1 üzerinde çalıştırma
+
+[Kurulum kılavuzu](KURULUM.md) · [Canlı akışı başlatma](run.sh)
+
+Bu depo kart uygulamasını ve çevrimdışı demoyu içerir. Kartta çalıştırmak için uyumlu TI EdgeAI sistem imajı ve ayrıca yetkili erişimle edinilen model paketi gerekir. Ağırlıklar ve eğitim verileri herkese açık değildir. Yeni kurulum betiklerinin gerçek kart testi bekleniyor.
+
 ## Demoyu dene
 
 1. Bu sayfada **Code → Download ZIP** seçeneğiyle dosyaları indir ve arşivi çıkar.
@@ -27,6 +33,3 @@ NöroPL, makinelerin ve insansız sistemlerin çevrelerindeki nesnelerin uzaklı
 
 İlk canlı denemede Gemstone O1 üzerinde yaklaşık **26 derinlik karesi/sn** gözlendi. Bu değer tek kurulumdaki gözlemdir. Segmentasyon hızı ve uçtan uca gecikme ayrı ölçülür. Tek kameradan tahmin edilen mesafeler sahneye göre hata içerebilir.
 
-## Kapsam
-
-Bu depo etkileşimli görüntüleme arayüzünü içerir. Model ağırlıkları, kamera kayıtları ve kart çalışma ortamı paylaşılmamıştır. Mevcut LIVE01 kullanıcıları, kurulum klasörünün bir kopyasındaki `index.html` dosyasını bu sürümle değiştirip `bash run.sh` komutuyla canlı arayüzü açabilir.

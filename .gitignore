@@ -1,0 +1,14 @@
+.assets/
+*.npz
+*.npy
+*.onnx
+*.bin
+*.pt
+*.pth
+*.so
+__pycache__/
+*.log
+board.json
+link.json
+*.zip
+.env
